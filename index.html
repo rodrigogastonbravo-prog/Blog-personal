@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mi Blog Personal - Plantilla Escolar</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="container">
+        <div class="hero-top">
+          <p class="pill">Proyecto escolar</p>
+          <button id="themeToggle" class="theme-toggle" type="button" aria-pressed="false">
+            🌙 Modo oscuro
+          </button>
+        </div>
+        <h1>Mi Blog Personal</h1>
+        <p class="subtitle">
+          Un espacio para compartir ideas, hobbies, aprendizajes y proyectos.
+        </p>
+      </div>
+    </header>
+
+    <main class="container layout">
+      <section>
+        <h2>Últimas publicaciones</h2>
+        <div id="posts" class="post-grid" aria-live="polite"></div>
+      </section>
+
+      <aside class="card">
+        <h2>Sobre mí</h2>
+        <p>
+          ¡Hola! Soy <strong>[Tu nombre]</strong>. Me gusta aprender sobre
+          tecnología, arte y deportes. Este blog es parte de mi trabajo práctico.
+        </p>
+
+        <h3>Mis metas</h3>
+        <ul>
+          <li>Publicar 1 entrada por semana.</li>
+          <li>Agregar imágenes y videos propios.</li>
+          <li>Recibir comentarios respetuosos.</li>
+        </ul>
+      </aside>
+    </main>
+
+    <section class="container card">
+      <h2>Nueva publicación (simulada)</h2>
+      <form id="postForm">
+        <label>
+          Título
+          <input id="title" required minlength="5" placeholder="Ej: Mi primer torneo de ajedrez" />
+        </label>
+
+        <label>
+          Categoría
+          <select id="category">
+            <option>Escuela</option>
+            <option>Hobbies</option>
+            <option>Tecnología</option>
+            <option>Opinión</option>
+          </select>
+        </label>
+
+        <label>
+          Contenido
+          <textarea id="content" rows="4" required placeholder="Contá qué pasó, qué aprendiste y qué opinás..."></textarea>
+        </label>
+
+        <button type="submit">Agregar entrada</button>
+      </form>
+    </section>
+
+    <footer class="footer">
+      <p>Plantilla base para secundaria · Hecho con HTML, CSS y JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
