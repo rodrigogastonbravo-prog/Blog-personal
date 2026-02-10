@@ -10,6 +10,9 @@ Este proyecto es una base simple para que estudiantes armen un blog personal com
 - Diseño responsive para celular y PC.
 - Botón para alternar entre modo claro y modo oscuro.
 
+> Nota: si GitHub muestra conflicto en esta zona del README, conservá esta lista completa
+> (incluyendo la línea del modo oscuro) al resolver el merge.
+
 ## Cómo usar
 
 1. Descargá o cloná el repositorio.
