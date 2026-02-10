@@ -15,6 +15,7 @@ const posts = [
 
 const postsContainer = document.getElementById('posts');
 const postForm = document.getElementById('postForm');
+const themeToggle = document.getElementById('themeToggle');
 
 function renderPosts() {
   postsContainer.innerHTML = posts
@@ -28,6 +29,23 @@ function renderPosts() {
     `
     )
     .join('');
+}
+
+function applyTheme(theme) {
+  const isDark = theme === 'dark';
+  document.body.classList.toggle('dark', isDark);
+  themeToggle.setAttribute('aria-pressed', String(isDark));
+  themeToggle.textContent = isDark ? '☀️ Modo claro' : '🌙 Modo oscuro';
+}
+
+function getPreferredTheme() {
+  const savedTheme = localStorage.getItem('theme');
+
+  if (savedTheme === 'light' || savedTheme === 'dark') {
+    return savedTheme;
+  }
+
+  return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
 }
 
 postForm.addEventListener('submit', (event) => {
@@ -48,4 +66,11 @@ postForm.addEventListener('submit', (event) => {
   renderPosts();
 });
 
+themeToggle.addEventListener('click', () => {
+  const nextTheme = document.body.classList.contains('dark') ? 'light' : 'dark';
+  localStorage.setItem('theme', nextTheme);
+  applyTheme(nextTheme);
+});
+
+applyTheme(getPreferredTheme());
 renderPosts();

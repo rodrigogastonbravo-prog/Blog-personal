@@ -8,6 +8,10 @@ Este proyecto es una base simple para que estudiantes armen un blog personal com
 - Listado de publicaciones de ejemplo.
 - Formulario para simular nuevas entradas (sin backend).
 - Diseño responsive para celular y PC.
+- Botón para alternar entre modo claro y modo oscuro.
+
+> Nota: si GitHub muestra conflicto en esta zona del README, conservá esta lista completa
+> (incluyendo la línea del modo oscuro) al resolver el merge.
 
 ## Cómo usar
 

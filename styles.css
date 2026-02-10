@@ -6,6 +6,18 @@
   --primary: #4f46e5;
   --accent: #10b981;
   --shadow: 0 6px 24px rgba(15, 23, 42, 0.08);
+  --border: #d1d5db;
+}
+
+body.dark {
+  --bg: #0f172a;
+  --surface: #111827;
+  --text: #e5e7eb;
+  --muted: #9ca3af;
+  --primary: #818cf8;
+  --accent: #22c55e;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+  --border: #374151;
 }
 
 * {
@@ -32,12 +44,27 @@ body {
   margin-bottom: 1.5rem;
 }
 
+.hero-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem;
+}
+
 .pill {
   display: inline-block;
   background: rgba(255, 255, 255, 0.2);
   padding: 0.3rem 0.7rem;
   border-radius: 999px;
   margin: 0;
+}
+
+.theme-toggle {
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: rgba(0, 0, 0, 0.2);
+  color: #fff;
+  border-radius: 999px;
+  padding: 0.45rem 0.75rem;
 }
 
 .subtitle {
@@ -99,6 +126,11 @@ input,
 select,
 textarea {
   width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.6rem 0.7rem;
+  background: var(--surface);
+  color: var(--text);
   border: 1px solid #d1d5db;
   border-radius: 10px;
   padding: 0.6rem 0.7rem;
